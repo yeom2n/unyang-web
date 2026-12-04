@@ -242,6 +242,19 @@
         #subjectSettings summary { cursor: pointer; }
         #subjectInputs { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
         #subjectInputs input { width: 8em; margin-left: 4px; }
+        .meal-modal-header {
+            position: sticky;
+            top: 0;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding-block: 6px;
+            background: var(--card-bg);
+        }
+        .meal-modal-header h2 { margin: 0; }
+        .meal-modal-header button { flex-shrink: 0; min-height: 44px; }
     </style>
 </head>
 <body>
@@ -363,7 +376,10 @@
 <!-- 나이스 데이터로 생성되는 월별 목록 -->
 <div id="lunchModal" class="modal-overlay">
     <div class="modal-content">
-        <h2>🍱 월별 급식 식단표</h2>
+        <div class="meal-modal-header">
+            <h2>🍱 월별 급식 식단표</h2>
+            <button type="button" class="btn-icon" onclick="closeModal('lunchModal')">닫기</button>
+        </div>
         <label for="mealMonth">조회 월 </label><input id="mealMonth" type="month">
         <p style="font-size:13px;color:var(--secondary)">메뉴의 숫자는 나이스 원문의 알레르기 표시입니다.</p>
         <div id="monthlyMeals" aria-live="polite"></div>
