@@ -1,7 +1,7 @@
 {
   "version": 1,
   "school": "운양고등학교",
-  "updatedAt": "2026-12-22T11:40:28.516396+09:00",
+  "updatedAt": "2026-12-23T10:23:19.071415+09:00",
   "coverage": {
     "meals": [
       "20261101",
@@ -533,7 +533,7 @@
         "소떡소떡 (1.5.6.10.15.16)",
         "배추김치 (9)"
       ],
-      "calories": "853.2 Kcal"
+      "calories": "852.1 Kcal"
     },
     {
       "date": "20261229",
@@ -547,7 +547,7 @@
         "섞박지 (9)",
         "메론"
       ],
-      "calories": "678.4 Kcal"
+      "calories": "656.2 Kcal"
     },
     {
       "date": "20261230",
@@ -562,7 +562,7 @@
         "유자드레싱 (13)",
         "파인애플주스 (13)"
       ],
-      "calories": "489.9 Kcal"
+      "calories": "493.8 Kcal"
     },
     {
       "date": "20261231",
@@ -577,7 +577,7 @@
         "피자호떡 (1.2.5.6)",
         "배추겉절이 (9)"
       ],
-      "calories": "943.3 Kcal"
+      "calories": "948.4 Kcal"
     },
     {
       "date": "20270104",
@@ -1160,8 +1160,118 @@
       "gradeUnknown": false
     },
     {
+      "date": "20260723",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260724",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260725",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
       "date": "20260725",
       "name": "토요휴업일",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260726",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260727",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260728",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260729",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260730",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260731",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260801",
+      "name": "여름방학",
       "description": "",
       "grades": [
         1,
@@ -1182,8 +1292,151 @@
       "gradeUnknown": false
     },
     {
+      "date": "20260802",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260803",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260804",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260805",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260806",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260807",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260808",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
       "date": "20260808",
       "name": "토요휴업일",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260809",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260810",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260811",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260812",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260813",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260814",
+      "name": "여름방학",
       "description": "",
       "grades": [
         1,
@@ -1204,8 +1457,41 @@
       "gradeUnknown": false
     },
     {
+      "date": "20260815",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260816",
+      "name": "여름방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
       "date": "20260817",
       "name": "대체공휴일",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20260817",
+      "name": "여름방학",
       "description": "",
       "grades": [
         1,
@@ -1456,7 +1742,6 @@
       "description": "",
       "grades": [
         1,
-        2,
         3
       ],
       "gradeUnknown": false
@@ -1736,8 +2021,107 @@
       "gradeUnknown": false
     },
     {
+      "date": "20270108",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270109",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
       "date": "20270109",
       "name": "토요휴업일",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270110",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270111",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270112",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270113",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270114",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270115",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270116",
+      "name": "겨울방학",
       "description": "",
       "grades": [
         1,
@@ -1758,6 +2142,83 @@
       "gradeUnknown": false
     },
     {
+      "date": "20270117",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270118",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270119",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270120",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270121",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270122",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270123",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
       "date": "20270123",
       "name": "토요휴업일",
       "description": "",
@@ -1769,8 +2230,162 @@
       "gradeUnknown": false
     },
     {
+      "date": "20270124",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270125",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270126",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270127",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270128",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270129",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270130",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
       "date": "20270130",
       "name": "토요휴업일",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270131",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270201",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270202",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270203",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270204",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270205",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270206",
+      "name": "겨울방학",
       "description": "",
       "grades": [
         1,
@@ -1792,7 +2407,84 @@
     },
     {
       "date": "20270207",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270207",
       "name": "설날",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270208",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270209",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270210",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270211",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270212",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270213",
+      "name": "겨울방학",
       "description": "",
       "grades": [
         1,
@@ -1813,6 +2505,83 @@
       "gradeUnknown": false
     },
     {
+      "date": "20270214",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270215",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270216",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270217",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270218",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270219",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270220",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
       "date": "20270220",
       "name": "토요휴업일",
       "description": "",
@@ -1824,8 +2593,96 @@
       "gradeUnknown": false
     },
     {
+      "date": "20270221",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270222",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270223",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270224",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270225",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270226",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270227",
+      "name": "겨울방학",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
       "date": "20270227",
       "name": "토요휴업일",
+      "description": "",
+      "grades": [
+        1,
+        2,
+        3
+      ],
+      "gradeUnknown": false
+    },
+    {
+      "date": "20270228",
+      "name": "겨울방학",
       "description": "",
       "grades": [
         1,
